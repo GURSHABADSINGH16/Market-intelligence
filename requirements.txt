@@ -1,0 +1,3 @@
+# Core data engine uses Python standard library only.
+# Desktop interface dependency:
+PySide6>=6.7

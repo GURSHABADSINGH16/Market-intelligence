@@ -1,0 +1,2 @@
+state,district,latitude,longitude,crop_focus,coordinate_source,verified
+Haryana,Sirsa,29.53,75.02,mustard;cotton;wheat,VERIFY_COORDINATES_BEFORE_USE,no
